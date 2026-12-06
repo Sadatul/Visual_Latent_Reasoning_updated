@@ -1,0 +1,11 @@
+[project]
+name = "monet-heads"
+version = "0.1.0"
+description = "Monet-7B interpretability: heads that push it into latent visual reasoning (local side: Modal CLI, analysis, plots)"
+requires-python = ">=3.13"
+dependencies = [
+    "matplotlib>=3.11.2",
+    "modal>=1.7.0",
+    "numpy>=2.5.5",
+    "pandas>=3.1.2",
+]
